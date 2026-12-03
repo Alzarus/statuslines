@@ -1,0 +1,27 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local agent settings (may hold approved commands with credentials)
+.claude/settings.local.json
+.gemini/settings.local.json
+.mcp.json
+
+# Dependencies and build output
+node_modules/
+dist/
+build/
+coverage/
+
+# Editors and OS
+.idea/
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
+*.log
