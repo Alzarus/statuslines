@@ -1,4 +1,4 @@
-# agent-statuslines
+# statuslines
 
 Statuslines portáteis para **Claude Code** e **Antigravity CLI (`agy`)**, exibindo em uma linha:
 modelo, barra de uso de contexto, janelas de limite (5h e 7d com contagem regressiva), custo da sessão, linhas alteradas e aviso de cache frio.
@@ -20,8 +20,8 @@ Model  [██░░░░░░░░] 16% · 5h 8% (1h45m) 7d 2% (6d17h) · $4
 ### macOS e Linux
 
 ```bash
-git clone https://github.com/Alzarus/agent-statuslines.git
-cd agent-statuslines
+git clone https://github.com/Alzarus/statuslines.git
+cd statuslines
 bash install.sh
 ```
 
@@ -33,8 +33,8 @@ Opções do `install.sh`:
 ### Windows (PowerShell)
 
 ```powershell
-git clone https://github.com/Alzarus/agent-statuslines.git
-cd agent-statuslines
+git clone https://github.com/Alzarus/statuslines.git
+cd statuslines
 .\install.ps1
 ```
 
